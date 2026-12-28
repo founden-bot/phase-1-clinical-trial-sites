@@ -7,7 +7,6 @@ We looked up the first registered drug trial of 2,671 companies since January 20
 - [How a company picks the country for its first trial, and what we counted](https://newscience.ac/blog/where-companies-run-their-first-drug-trial)
 - [Trials that look for hospitals and clinics now](https://newscience.ac/clinical-trial-leads/looking-for-sites)
 - [CSV](phase-1-clinical-trial-sites.csv)
-- [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 
 From ClinicalTrials.gov, read on December 27, 2026. The registry holds each clinic under many spellings, which we put together by reading. The count says how often a clinic was chosen, not how well it works. Some trials name no clinic. Is a clinic missing or wrong? Open an issue.
 
